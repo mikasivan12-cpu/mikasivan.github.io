@@ -2,6 +2,9 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Mika Sivan portfolio</title>
 <meta name="claude:search" content="A one-page portfolio for creative and visual content creator Mika Sivan. Visitors browse vertical videos and photos by category (brands Otello and Super-Pharm, fashion, art in content), split into videos, graphics and photos, open any piece full size, and read a short bio in English and Hebrew. White gallery-style page with hand-drawn wobbling lettering. Creator portfolio, media kit, showreel.">
+<meta property="og:title" content="Mika Sivan portfolio">
+<meta property="og:description" content="Creative and visual content creator who loves art and design.">
+<meta property="og:image" content="https://mikasivan12-cpu.github.io/mikasivan.github.io/portrait-drawing.jpg">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500&display=swap">
 <style>
@@ -37,7 +40,7 @@ nav a{padding-block:10px;font-size:15px}
 <header><h1 class="ink" data-ink="mika" data-r="572/390">Mika Sivan</h1>
 <p>Creative and visual content creator who loves art and design. I make content for brands, and sometimes I draw on top of it.</p>
 <div class="doodles" aria-hidden="true"><i class="ink" data-ink="star" data-r="201/207"></i><i class="ink" data-ink="bow" data-r="211/207"></i><i class="ink" data-ink="heart" data-r="190/207"></i></div></header>
-<img src="img/portrait-drawing.jpg" width="1009" height="1258" alt="Colored pencil illustration by Mika Sivan: a woman with wavy dark hair and a ladybug hair clip">
+<img src="portrait-drawing.jpg" width="1009" height="1258" alt="Colored pencil illustration by Mika Sivan: a woman with wavy dark hair and a ladybug hair clip">
 </div></div>
 
 <style>
@@ -75,7 +78,7 @@ footer h2{width:230px}footer p{font-size:18px}footer .links{display:flex;flex-wr
 @media(max-width:620px){#about{grid-template-columns:1fr}}
 </style>
 <div class="wrap"><section id="about">
-<img src="img/mika.jpg" width="970" height="1206" alt="Portrait of Mika Sivan, with long dark hair and a pearl pendant" loading="lazy">
+<img src="mika.jpg" width="970" height="1206" alt="Portrait of Mika Sivan, with long dark hair and a pearl pendant" loading="lazy">
 <div><h2 class="ink" data-ink="about" data-r="808/170">About me</h2>
 <p>Hi! I'm Mika Sivan. I study visual communication at Bezalel Academy in Jerusalem, and a lot of my content is directly inspired by what I learn. I love art, design, fashion and vintage clothing. I'm also an illustrator, I animate classically, and I edit.</p>
 <p lang="he" dir="rtl">היי! אני מיקה סיוון. אני לומדת תקשורת חזותית באקדמיה בצלאל בירושלים, והרבה מהתוכן שלי שואב השראה ישירות ממה שאני לומדת. אני אוהבת אמנות, עיצוב, אופנה ובגדי וינטג׳. אני גם מאיירת, עושה אנימציה קלאסית ועורכת וידאו.</p></div>
@@ -97,7 +100,7 @@ dialog button:hover{color:var(--red)}
 <script>{
 const $=s=>document.querySelector(s);
 // each category: groups of [label, columns, shape, [[file, caption], ...]]
-// names starting with "v" are moving pieces in /vid with a poster in /img
+// names starting with "v" are moving pieces (.mp4) with a matching .jpg poster
 const work={
  'super-pharm':[['Videos',3,'9/16',[['vspa','Super-Pharm YNG: a makeup bag, item by item'],['vshair','Super-Pharm YNG: three hairstyles'],['vsexp','Super-Pharm YNG: how I make my animated graphics']]],
   ['Graphics',3,'5/7',[['vgloss','Super-Pharm YNG: lip gloss, animated bows'],['veye','Super-Pharm YNG: eye patches, animated hearts'],['vjelly','Super-Pharm YNG: animated stars']]],
@@ -106,10 +109,10 @@ const work={
   ['Photos',3,'9/16',[['2681','Otello: the drawing and the cone'],['2620','Otello: sketching at the window'],['2799','Otello: ice cream for two'],['3272','Otello: pink and green swirl'],['2906','Otello: a break on the curb'],['2731','Otello: pistachio, matching cardigan'],['2607','Otello: waffle first'],['2777','Otello: two cones'],['2758','Otello: sharing by the window']]]],
  fashion:[['Videos',4,'9/16',[['vf3a','Fashion: get dressed with me'],['vf80','Fashion: red turtleneck, denim skirt'],['vf52','Fashion: white jeans, green cardigan'],['vffd','Fashion: layers over a white skirt'],['vf2d','Fashion: plaid skirt, black boots'],['vf94','Fashion: striped sweater, tall boots'],['vf40','Fashion: red bandana, denim capris'],['vf14','Fashion: outfit change']]]],
  art:[['Videos',2,'9/16',[['vart','Art: a makeup video that turns into animation'],['vdrew','Art: let’s see if I drew you']]],['Photos',1,'9/16',[['2602','Art: the real cone and the drawn one']]]]};
-document.querySelectorAll('[data-ink]').forEach(e=>{e.style.backgroundImage=`url(ink/${e.dataset.ink}.png)`;e.style.aspectRatio=e.dataset.r});
+document.querySelectorAll('[data-ink]').forEach(e=>{e.style.backgroundImage=`url(${e.dataset.ink}.png)`;e.style.aspectRatio=e.dataset.r});
 const list=[],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const card=(f,c,r)=>{const i=list.push([f,c])-1,b=document.createElement('button');b.className='shot';b.style.aspectRatio=r;if(f[0]=='v')b.style.background=`url(img/${f}.jpg) center/cover`;b.setAttribute('aria-label','Open: '+c);
- b.innerHTML=f[0]=='v'?`<video src="vid/${f}.mp4" poster="img/${f}.jpg" muted loop playsinline preload="none"></video>`:`<img src="img/${f}.jpg" alt="" loading="lazy">`;
+const card=(f,c,r)=>{const i=list.push([f,c])-1,b=document.createElement('button');b.className='shot';b.style.aspectRatio=r;if(f[0]=='v')b.style.background=`url(${f}.jpg) center/cover`;b.setAttribute('aria-label','Open: '+c);
+ b.innerHTML=f[0]=='v'?`<video src="${f}.mp4" poster="${f}.jpg" muted loop playsinline preload="none"></video>`:`<img src="${f}.jpg" alt="" loading="lazy">`;
  b.onclick=()=>show(i);return b};
 for(const id in work)for(const[label,n,r,items]of work[id]){const set=document.createElement('div');set.className='set';
  set.innerHTML=`<h4>${label}</h4><div class="grid" style="--n:${n}"></div>`;items.forEach(([f,c])=>set.lastChild.append(card(f,c,r)));$('#'+id+' .sets').append(set)}
@@ -117,8 +120,8 @@ const seen=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on}
 document.querySelectorAll('.shot video').forEach(v=>seen.observe(v));
 let at=0;
 function show(i){at=(i+list.length)%list.length;const[f,c]=list[at],s=$('#stage');s.textContent='';let m;
- if(f[0]=='v'){m=document.createElement('video');m.src=`vid/${f}.mp4`;m.poster=`img/${f}.jpg`;m.controls=m.loop=m.playsInline=true}
- else{m=new Image;m.src=`img/${f}.jpg`;m.alt=c}
+ if(f[0]=='v'){m=document.createElement('video');m.src=`${f}.mp4`;m.poster=`${f}.jpg`;m.controls=m.loop=m.playsInline=true}
+ else{m=new Image;m.src=`${f}.jpg`;m.alt=c}
  s.append(m);$('#cap').textContent=c;const d=$('#box');if(!d.open)d.showModal();
  document.querySelectorAll('.shot video').forEach(v=>v.pause());
  if(m.play)m.play().catch(()=>{})}
