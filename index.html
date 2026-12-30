@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mika Sivan portfolio</title>
+<meta name="claude:search" content="A one-page portfolio for creative and visual content creator Mika Sivan. Visitors browse vertical videos and photos by category (brands Otello and Super-Pharm, fashion, art in content), split into videos, graphics and photos, open any piece full size, and read a short bio in English and Hebrew. White gallery-style page with hand-drawn wobbling lettering. Creator portfolio, media kit, showreel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--ink:#111;--soft:#565656;--red:#c4283e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Heebo,Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+p{margin:0;max-width:44ch}h1,h2{margin:0;font-size:0;line-height:0}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+.ink{display:block;background-size:300% 100%;background-repeat:no-repeat;animation:boil .66s steps(3) infinite}
+@keyframes boil{from{background-position:0 0}to{background-position:150% 0}}
+.shot{display:block;position:relative;width:100%;padding:0;border:0;background:#f1f1f1;cursor:pointer;overflow:hidden}
+.shot img,.shot video{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.shot:hover img,.shot:hover video{opacity:.9}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:0 clamp(18px,3.4vw,44px);padding-block:18px}
+nav a{padding-block:10px;font-size:15px}
+.soc{margin-left:auto}.soc+.soc{margin-left:0}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2.2vw,28px);padding-block:clamp(16px,4vw,56px) clamp(56px,9vw,120px);align-items:center}
+.hero h1{max-width:480px}.hero img{display:block;width:min(100%,500px);height:auto;margin-inline:auto}
+.hero p{margin-top:clamp(18px,3vw,34px);font-size:clamp(16px,1.6vw,19px);max-width:24ch}
+.doodles{display:flex;gap:16px;margin-top:clamp(20px,4vw,48px)}.doodles i{width:clamp(34px,4.4vw,56px)}
+@media(max-width:620px){.soc{display:none}nav{justify-content:space-between;gap:0 12px}.hero{grid-template-columns:minmax(0,1fr);gap:28px}.hero img{width:78%}.hero header{display:grid;grid-template-columns:3fr 2fr;gap:0 20px;align-items:end}.hero p{max-width:none;grid-column:1/-1}.doodles{grid-area:1/2;margin:0 0 14px;gap:10px}}
+</style>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#brands">Brands</a><a href="#fashion">Fashion</a><a href="#art">Art in content</a><a href="#about">About me</a><a class="soc" href="https://www.instagram.com/mika_sivan/" target="_blank" rel="noopener">Instagram</a><a class="soc" href="https://www.tiktok.com/@mikasivan03" target="_blank" rel="noopener">TikTok</a></nav>
+<div class="hero">
+<header><h1 class="ink" data-ink="mika" data-r="572/390">Mika Sivan</h1>
+<p>Creative and visual content creator who loves art and design. I make content for brands, and sometimes I draw on top of it.</p>
+<div class="doodles" aria-hidden="true"><i class="ink" data-ink="star" data-r="201/207"></i><i class="ink" data-ink="bow" data-r="211/207"></i><i class="ink" data-ink="heart" data-r="190/207"></i></div></header>
+<img src="img/portrait-drawing.jpg" width="1009" height="1258" alt="Colored pencil illustration by Mika Sivan: a woman with wavy dark hair and a ladybug hair clip">
+</div></div>
+
+<style>
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:clamp(8px,1.4vw,18px);padding-bottom:clamp(64px,10vw,140px)}
+.cat>header{position:sticky;top:24px;align-self:start;padding-right:8px}
+.cat h2,.cat h3.ink{width:min(100%,250px);margin:0;font-size:0;line-height:0}
+.cat header p{margin-top:16px;font-size:15px;color:var(--soft)}
+.sets{display:flex;flex-wrap:wrap;gap:clamp(32px,4.4vw,60px) clamp(8px,1.4vw,18px)}
+.set{flex:1 1 100%}.set h4{margin:0 0 10px;font-size:17px;line-height:1.3;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(8px,1.4vw,18px)}
+#art .set{flex:2.05 1 0}#art .set+.set{flex-grow:1}
+#brands>header{display:flex;flex-wrap:wrap;align-items:end;gap:12px 32px;padding-bottom:clamp(28px,4vw,52px)}
+#brands>header h2{width:min(72vw,400px)}#brands>header a{padding-block:10px;font-size:15px}
+#brands .cat h3.ink{width:min(100%,190px)}
+@media(max-width:620px){#brands>header h2{margin-right:20%}.cat{grid-template-columns:minmax(0,1fr);gap:22px}.cat>header{position:static}.cat h2{width:230px}
+#art .set,#art .set+.set{flex:1 1 100%}.grid{grid-template-columns:1fr 1fr}
+.shot:first-child:nth-last-child(odd){grid-column:1/-1;aspect-ratio:4/5!important}}
+</style>
+<main class="wrap">
+<section id="brands"><header><h2 class="ink" data-ink="brands" data-r="772/207">Brands</h2><a href="#super-pharm">Super-Pharm</a><a href="#otello">Otello</a></header>
+<div class="cat" id="super-pharm"><header><h3 class="ink" data-ink="superpharm" data-r="563/316">Super-Pharm</h3><p>Beauty videos, hand-drawn animated graphics and photos for Super-Pharm YNG.</p></header><div class="sets"></div></div>
+<div class="cat" id="otello"><header><h3 class="ink" data-ink="otello" data-r="616/170">Otello</h3><p>Videos and photos for Otello Gelato, starring friends, matcha and my sketchbook.</p></header><div class="sets"></div></div></section>
+<section class="cat" id="fashion"><header><h2 class="ink" data-ink="fashion" data-r="642/170">Fashion</h2><p>Get-dressed-with-me videos, one outfit at a time.</p></header><div class="sets"></div></section>
+<section class="cat" id="art"><header><h2 class="ink" data-ink="artcontent" data-r="715/316">Art in content</h2><p>How I bring drawing and animation into my videos and brand content.</p></header><div class="sets"></div></section>
+</main>
+
+<style>
+#about{display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,6vw,84px);align-items:center;padding-bottom:clamp(64px,10vw,140px)}
+#about img{display:block;width:100%;height:auto}
+#about h2{width:min(100%,360px);margin-bottom:28px}
+#about [lang=he]{margin-top:28px;font-size:17px}
+footer{border-top:1px solid #ddd;padding-block:clamp(40px,6vw,72px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 72px;align-items:center}
+footer h2{width:230px}footer p{font-size:18px}footer .links{display:flex;flex-wrap:wrap;gap:0 28px;font-size:18px}.links a{padding-block:10px}
+@media(max-width:620px){#about{grid-template-columns:1fr}}
+</style>
+<div class="wrap"><section id="about">
+<img src="img/mika.jpg" width="970" height="1206" alt="Portrait of Mika Sivan, with long dark hair and a pearl pendant" loading="lazy">
+<div><h2 class="ink" data-ink="about" data-r="808/170">About me</h2>
+<p>Hi! I'm Mika Sivan. I study visual communication at Bezalel Academy in Jerusalem, and a lot of my content is directly inspired by what I learn. I love art, design, fashion and vintage clothing. I'm also an illustrator, I animate classically, and I edit.</p>
+<p lang="he" dir="rtl">היי! אני מיקה סיוון. אני לומדת תקשורת חזותית באקדמיה בצלאל בירושלים, והרבה מהתוכן שלי שואב השראה ישירות ממה שאני לומדת. אני אוהבת אמנות, עיצוב, אופנה ובגדי וינטג׳. אני גם מאיירת, עושה אנימציה קלאסית ועורכת וידאו.</p></div>
+</section></div>
+<footer><div class="wrap"><h2 class="ink" data-ink="workwithme" data-r="666/316">Work with me</h2><div><p class="links"><a href="https://www.instagram.com/mika_sivan/" target="_blank" rel="noopener">Instagram @mika_sivan</a><a href="https://www.tiktok.com/@mikasivan03" target="_blank" rel="noopener">TikTok @mikasivan03</a></p></div></div></footer>
+
+<style>
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#fff;color:var(--ink)}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center}
+#stage{height:100%;width:100%;display:grid;place-items:center;padding-inline:16px}
+#stage>*{max-width:100%;max-height:100%;height:100%;object-fit:contain}
+dialog button{min-width:64px;min-height:44px;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+dialog button:hover{color:var(--red)}
+.top{justify-self:end;padding:6px 10px}.bar{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:8px 12px 14px}
+.bar p{flex:0 1 340px;text-align:center;font-size:15px;line-height:1.35}
+</style>
+<dialog id="box" aria-label="Full size view"><div class="top"><button id="close">Close</button></div><div id="stage"></div><div class="bar"><button id="prev">Back</button><p id="cap"></p><button id="next">Next</button></div></dialog>
+
+<script>{
+const $=s=>document.querySelector(s);
+// each category: groups of [label, columns, shape, [[file, caption], ...]]
+// names starting with "v" are moving pieces in /vid with a poster in /img
+const work={
+ 'super-pharm':[['Videos',3,'9/16',[['vspa','Super-Pharm YNG: a makeup bag, item by item'],['vshair','Super-Pharm YNG: three hairstyles'],['vsexp','Super-Pharm YNG: how I make my animated graphics']]],
+  ['Graphics',3,'5/7',[['vgloss','Super-Pharm YNG: lip gloss, animated bows'],['veye','Super-Pharm YNG: eye patches, animated hearts'],['vjelly','Super-Pharm YNG: animated stars']]],
+  ['Photos',4,'5/7',[['0930','Super-Pharm YNG: lip gloss'],['1512','Super-Pharm YNG: eye patches'],['8305','Super-Pharm YNG: filming outside'],['8174','Super-Pharm YNG: in the park']]]],
+ otello:[['Videos',3,'9/16',[['voa','Otello: how do you Otello with friends?'],['vomatcha','Otello: a matcha ice cream date'],['vopack','Otello: the takeaway box']]],
+  ['Photos',3,'9/16',[['2681','Otello: the drawing and the cone'],['2620','Otello: sketching at the window'],['2799','Otello: ice cream for two'],['3272','Otello: pink and green swirl'],['2906','Otello: a break on the curb'],['2731','Otello: pistachio, matching cardigan'],['2607','Otello: waffle first'],['2777','Otello: two cones'],['2758','Otello: sharing by the window']]]],
+ fashion:[['Videos',4,'9/16',[['vf3a','Fashion: get dressed with me'],['vf80','Fashion: red turtleneck, denim skirt'],['vf52','Fashion: white jeans, green cardigan'],['vffd','Fashion: layers over a white skirt'],['vf2d','Fashion: plaid skirt, black boots'],['vf94','Fashion: striped sweater, tall boots'],['vf40','Fashion: red bandana, denim capris'],['vf14','Fashion: outfit change']]]],
+ art:[['Videos',2,'9/16',[['vart','Art: a makeup video that turns into animation'],['vdrew','Art: let’s see if I drew you']]],['Photos',1,'9/16',[['2602','Art: the real cone and the drawn one']]]]};
+document.querySelectorAll('[data-ink]').forEach(e=>{e.style.backgroundImage=`url(ink/${e.dataset.ink}.png)`;e.style.aspectRatio=e.dataset.r});
+const list=[],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const card=(f,c,r)=>{const i=list.push([f,c])-1,b=document.createElement('button');b.className='shot';b.style.aspectRatio=r;if(f[0]=='v')b.style.background=`url(img/${f}.jpg) center/cover`;b.setAttribute('aria-label','Open: '+c);
+ b.innerHTML=f[0]=='v'?`<video src="vid/${f}.mp4" poster="img/${f}.jpg" muted loop playsinline preload="none"></video>`:`<img src="img/${f}.jpg" alt="" loading="lazy">`;
+ b.onclick=()=>show(i);return b};
+for(const id in work)for(const[label,n,r,items]of work[id]){const set=document.createElement('div');set.className='set';
+ set.innerHTML=`<h4>${label}</h4><div class="grid" style="--n:${n}"></div>`;items.forEach(([f,c])=>set.lastChild.append(card(f,c,r)));$('#'+id+' .sets').append(set)}
+const seen=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{if(on&&!calm&&!$('#box').open){v.muted=true;v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+document.querySelectorAll('.shot video').forEach(v=>seen.observe(v));
+let at=0;
+function show(i){at=(i+list.length)%list.length;const[f,c]=list[at],s=$('#stage');s.textContent='';let m;
+ if(f[0]=='v'){m=document.createElement('video');m.src=`vid/${f}.mp4`;m.poster=`img/${f}.jpg`;m.controls=m.loop=m.playsInline=true}
+ else{m=new Image;m.src=`img/${f}.jpg`;m.alt=c}
+ s.append(m);$('#cap').textContent=c;const d=$('#box');if(!d.open)d.showModal();
+ document.querySelectorAll('.shot video').forEach(v=>v.pause());
+ if(m.play)m.play().catch(()=>{})}
+$('#prev').onclick=()=>show(at-1);$('#next').onclick=()=>show(at+1);$('#close').onclick=()=>$('#box').close();
+$('#box').addEventListener('close',()=>{$('#stage').textContent='';document.querySelectorAll('.shot video').forEach(v=>{seen.unobserve(v);seen.observe(v)})});
+$('#box').addEventListener('keydown',e=>{if(e.target.tagName=='VIDEO')return;if(e.key=='ArrowRight')show(at+1);if(e.key=='ArrowLeft')show(at-1)});
+if(location.hash.length>1){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+}</script></body></html>
