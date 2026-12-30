@@ -88,7 +88,7 @@ footer h2{width:230px}footer p{font-size:18px}footer .links{display:flex;flex-wr
 <style>
 dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#fff;color:var(--ink)}
 dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center}
-#stage{height:100%;width:100%;display:grid;place-items:center;padding-inline:16px}
+#stage{height:100%;width:100%;overflow:hidden;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;padding-inline:16px}
 #stage>*{max-width:100%;max-height:100%;height:100%;object-fit:contain}
 dialog button{min-width:64px;min-height:44px;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 dialog button:hover{color:var(--red)}
